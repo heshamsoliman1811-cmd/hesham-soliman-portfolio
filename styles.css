@@ -1612,9 +1612,43 @@ button {
   }
 }
 
+/* Language Toggle */
+.mobile-controls {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  padding: 0.42rem 0.78rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: rgba(255, 255, 255, 0.02);
+  font-family: 'IBM Plex Sans Arabic', var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--accent);
+  line-height: 1.2;
+  transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.lang-toggle:hover {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+  color: var(--accent-hover);
+}
+
 @media (max-width: 720px) {
   .nav-links {
     display: none;
+  }
+
+  .mobile-controls {
+    display: flex;
   }
 
   .menu-toggle {
@@ -1646,6 +1680,138 @@ button {
   .hero-metrics {
     gap: 1rem;
   }
+}
+
+/* ==========================================================================
+   Arabic RTL Overrides — IBM Plex Sans Arabic & Proper Mirroring
+   ========================================================================== */
+
+[dir='rtl'] {
+  --font-display: 'IBM Plex Sans Arabic', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'IBM Plex Sans Arabic', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Sans Arabic', 'JetBrains Mono', ui-monospace, sans-serif;
+}
+
+/* Never apply negative/positive tracking to connected Arabic script */
+[dir='rtl'] .eyebrow,
+[dir='rtl'] .section-index,
+[dir='rtl'] .hero-title,
+[dir='rtl'] .hero-role,
+[dir='rtl'] .section-title,
+[dir='rtl'] .contact-title,
+[dir='rtl'] .project-meta,
+[dir='rtl'] .project-title,
+[dir='rtl'] .project-cta,
+[dir='rtl'] .capability-title,
+[dir='rtl'] .education-eyebrow,
+[dir='rtl'] .education-degree,
+[dir='rtl'] .ledger-key,
+[dir='rtl'] .portrait-meta-label,
+[dir='rtl'] .media-caption,
+[dir='rtl'] .filter-btn,
+[dir='rtl'] .exp-role,
+[dir='rtl'] .metric-value,
+[dir='rtl'] .metric-label,
+[dir='rtl'] .stack-label,
+[dir='rtl'] .form-label,
+[dir='rtl'] .contact-label,
+[dir='rtl'] .btn,
+[dir='rtl'] .btn-text-copy,
+[dir='rtl'] .copy-hint,
+[dir='rtl'] .modal-index,
+[dir='rtl'] .modal-subhead,
+[dir='rtl'] .spec-label,
+[dir='rtl'] .modal-tag,
+[dir='rtl'] .back-top,
+[dir='rtl'] .footer-copy {
+  letter-spacing: 0 !important;
+  text-transform: none;
+}
+
+[dir='rtl'] .hero-title {
+  line-height: 1.24;
+  font-weight: 600;
+}
+
+[dir='rtl'] .section-title,
+[dir='rtl'] .contact-title {
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+[dir='rtl'] .project-card,
+[dir='rtl'] .exp-trigger {
+  text-align: right;
+}
+
+[dir='rtl'] .portrait-meta-value,
+[dir='rtl'] .ledger-val {
+  text-align: left;
+}
+
+[dir='rtl'] .capability-item {
+  border-right: none;
+  border-left: 1px solid var(--border);
+}
+
+[dir='rtl'] .capability-item:first-child {
+  padding-left: 2rem;
+  padding-right: 0;
+}
+
+[dir='rtl'] .capability-item:last-child {
+  border-left: none;
+  padding-right: 2rem;
+  padding-left: 0;
+}
+
+[dir='rtl'] .exp-details-inner {
+  padding-left: 2rem;
+  padding-right: calc(160px + 2rem);
+}
+
+[dir='rtl'] .exp-bullets li,
+[dir='rtl'] .modal-bullets li {
+  padding-left: 0;
+  padding-right: 1.2rem;
+}
+
+[dir='rtl'] .exp-bullets li::before,
+[dir='rtl'] .modal-bullets li::before {
+  left: auto;
+  right: 0;
+}
+
+[dir='rtl'] .form-select {
+  background-position: 18px 52%, 13px 52%;
+  padding-right: 0.9rem;
+  padding-left: 2.5rem;
+}
+
+[dir='rtl'] .btn:hover .dir-arrow {
+  transform: translateX(-2px);
+}
+
+@media (max-width: 960px) {
+  [dir='rtl'] .capability-item {
+    border-left: none;
+    padding-inline: 0;
+  }
+
+  [dir='rtl'] .capability-item:first-child,
+  [dir='rtl'] .capability-item:last-child {
+    padding-inline: 0;
+  }
+
+  [dir='rtl'] .exp-details-inner {
+    padding-inline: 0;
+  }
+}
+
+/* Keep brand monogram letters monospace and crisp in both directions */
+.brand-mark {
+  font-family: 'JetBrains Mono', ui-monospace, monospace !important;
+  direction: ltr;
 }
 
 @media (prefers-reduced-motion: reduce) {

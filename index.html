@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="./styles.css" />
@@ -37,37 +37,55 @@
     <div class="container header-inner">
       <a href="#top" class="brand" id="brand-logo" aria-label="Hesham Soliman Ebrahim home">
         <span class="brand-mark">HS</span>
-        <span class="brand-name">Hesham Soliman</span>
+        <span class="brand-name" data-i18n="brandName">Hesham Soliman</span>
       </a>
 
       <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
-        <a href="#operations" class="nav-link">Operations</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#profile" class="nav-link">Profile</a>
-        <a href="#contact" class="nav-cta" id="nav-contact-btn">Contact</a>
+        <a href="#operations" class="nav-link" data-i18n="navOperations">Operations</a>
+        <a href="#experience" class="nav-link" data-i18n="navExperience">Experience</a>
+        <a href="#skills" class="nav-link" data-i18n="navSkills">Skills</a>
+        <a href="#profile" class="nav-link" data-i18n="navProfile">Profile</a>
+        <button
+          type="button"
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language to Arabic"
+        >
+          عربي
+        </button>
+        <a href="#contact" class="nav-cta" id="nav-contact-btn" data-i18n="navContact">Contact</a>
       </nav>
 
-      <button
-        class="menu-toggle"
-        id="menu-toggle"
-        type="button"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="mobile-drawer"
-      >
-        <span class="menu-line"></span>
-        <span class="menu-line"></span>
-      </button>
+      <div class="mobile-controls">
+        <button
+          type="button"
+          class="lang-toggle lang-toggle-mobile"
+          id="lang-toggle-mobile"
+          aria-label="Switch language to Arabic"
+        >
+          عربي
+        </button>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
     </div>
 
     <div class="mobile-drawer" id="mobile-drawer" hidden>
       <div class="container mobile-drawer-inner">
-        <a href="#operations" class="mobile-link">Operations</a>
-        <a href="#experience" class="mobile-link">Experience</a>
-        <a href="#skills" class="mobile-link">Skills</a>
-        <a href="#profile" class="mobile-link">Profile</a>
-        <a href="#contact" class="mobile-link mobile-link-accent">Contact</a>
+        <a href="#operations" class="mobile-link" data-i18n="navOperations">Operations</a>
+        <a href="#experience" class="mobile-link" data-i18n="navExperience">Experience</a>
+        <a href="#skills" class="mobile-link" data-i18n="navSkills">Skills</a>
+        <a href="#profile" class="mobile-link" data-i18n="navProfile">Profile</a>
+        <a href="#contact" class="mobile-link mobile-link-accent" data-i18n="navContact">Contact</a>
       </div>
     </div>
   </header>
@@ -77,14 +95,14 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-content">
-          <p class="eyebrow">Al Khobar, Eastern Province &middot; KSA</p>
-          <h1 class="hero-title">
+          <p class="eyebrow" data-i18n="heroEyebrow">Al Khobar, Eastern Province &middot; KSA</p>
+          <h1 class="hero-title" data-i18n="heroTitle">
             Hesham Soliman Ebrahim
           </h1>
-          <p class="hero-role">
+          <p class="hero-role" data-i18n="heroRole">
             Warehouse Foreman &middot; Storekeeper &middot; Inventory Control
           </p>
-          <p class="hero-subtitle">
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
             Warehouse foreman with one and a half years of warehouse experience at
             Mass Vision Trading Company in Al Khobar, supplying Aramco projects and
             keeping physical stock matched to the accounting system. Experienced in
@@ -93,7 +111,7 @@
 
           <div class="hero-actions">
             <a href="#operations" class="btn btn-primary" id="hero-work-btn">
-              Operational Focus
+              <span data-i18n="heroCtaWork">Operational Focus</span>
               <span class="btn-arrow" aria-hidden="true">&darr;</span>
             </a>
             <a
@@ -101,6 +119,7 @@
               download="CV-Hesham-Soliman-Ebrahim.pdf"
               class="btn btn-ghost"
               id="hero-cv-btn"
+              data-i18n="heroCtaCv"
             >
               Download CV (PDF)
             </a>
@@ -108,16 +127,16 @@
 
           <dl class="hero-metrics" aria-label="Key credentials">
             <div class="metric">
-              <dt class="metric-value">Aramco</dt>
-              <dd class="metric-label">Project supply</dd>
+              <dt class="metric-value" data-i18n="metric1Val">Aramco</dt>
+              <dd class="metric-label" data-i18n="metric1Lbl">Project supply</dd>
             </div>
             <div class="metric">
-              <dt class="metric-value">1.5 yrs</dt>
-              <dd class="metric-label">Warehouse experience</dd>
+              <dt class="metric-value" data-i18n="metric2Val">1.5 yrs</dt>
+              <dd class="metric-label" data-i18n="metric2Lbl">Warehouse experience</dd>
             </div>
             <div class="metric">
-              <dt class="metric-value">Jul 2027</dt>
-              <dd class="metric-label">Transferable Iqama</dd>
+              <dt class="metric-value" data-i18n="metric3Val">Jul 2027</dt>
+              <dd class="metric-label" data-i18n="metric3Lbl">Transferable Iqama</dd>
             </div>
           </dl>
         </div>
@@ -134,78 +153,37 @@
             </div>
             <div class="portrait-meta">
               <div class="portrait-meta-row">
-                <span class="portrait-meta-label">Current Role</span>
-                <span class="portrait-meta-value">Mass Vision Trading Co.</span>
+                <span class="portrait-meta-label" data-i18n="cardRoleLbl">Current Role</span>
+                <span class="portrait-meta-value" dir="ltr">Mass Vision Trading Co.</span>
               </div>
               <div class="portrait-meta-row">
-                <span class="portrait-meta-label">Iqama Status</span>
-                <span class="portrait-meta-value portrait-accent">Transferable &middot; Valid July 2027</span>
+                <span class="portrait-meta-label" data-i18n="cardIqamaLbl">Iqama Status</span>
+                <span class="portrait-meta-value portrait-accent" data-i18n="cardIqamaVal">Transferable &middot; Valid July 2027</span>
               </div>
               <div class="portrait-meta-row">
-                <span class="portrait-meta-label">Languages</span>
-                <span class="portrait-meta-value">Arabic &middot; English</span>
+                <span class="portrait-meta-label" data-i18n="cardLangLbl">Languages</span>
+                <span class="portrait-meta-value" data-i18n="cardLangVal">Arabic &middot; English</span>
               </div>
             </div>
           </div>
           <figcaption class="media-caption">
-            <span>HS &mdash; PROFILE</span>
-            <span>Al Khobar &middot; Available to Connect</span>
+            <span data-i18n="cardCapLeft">HS &mdash; PROFILE</span>
+            <span data-i18n="cardCapRight">Al Khobar &middot; Available to Connect</span>
           </figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- Operational Focus (Case Studies / Highlights) -->
+    <!-- Operational Focus -->
     <section class="section" id="operations">
       <div class="container">
         <div class="section-header section-header-split reveal">
           <div>
-            <p class="section-index">01 &mdash; Operations</p>
-            <h2 class="section-title">Areas of Focus</h2>
+            <p class="section-index" data-i18n="opsIndex">01 &mdash; Operations</p>
+            <h2 class="section-title" data-i18n="opsTitle">Areas of Focus</h2>
           </div>
 
-          <div class="filter-bar" id="focus-filters" role="tablist" aria-label="Filter operational areas">
-            <button
-              type="button"
-              class="filter-btn active"
-              role="tab"
-              aria-selected="true"
-              data-filter="all"
-              id="filter-all"
-            >
-              All
-            </button>
-            <button
-              type="button"
-              class="filter-btn"
-              role="tab"
-              aria-selected="false"
-              data-filter="Warehouse"
-              id="filter-warehouse"
-            >
-              Warehouse
-            </button>
-            <button
-              type="button"
-              class="filter-btn"
-              role="tab"
-              aria-selected="false"
-              data-filter="ERP & Data"
-              id="filter-erp"
-            >
-              ERP &amp; Data
-            </button>
-            <button
-              type="button"
-              class="filter-btn"
-              role="tab"
-              aria-selected="false"
-              data-filter="HSE & Logistics"
-              id="filter-hse"
-            >
-              HSE &amp; Logistics
-            </button>
-          </div>
+          <div class="filter-bar" id="focus-filters" role="tablist" aria-label="Filter operational areas"></div>
         </div>
 
         <div class="projects-grid" id="operations-grid"></div>
@@ -216,8 +194,8 @@
     <section class="section section-alt" id="experience">
       <div class="container">
         <div class="section-header reveal">
-          <p class="section-index">02 &mdash; History</p>
-          <h2 class="section-title">Work Experience</h2>
+          <p class="section-index" data-i18n="expIndex">02 &mdash; History</p>
+          <h2 class="section-title" data-i18n="expTitle">Work Experience</h2>
         </div>
 
         <div class="experience-list" id="experience-list"></div>
@@ -228,73 +206,15 @@
     <section class="section" id="skills">
       <div class="container">
         <div class="section-header reveal">
-          <p class="section-index">03 &mdash; Capabilities</p>
-          <h2 class="section-title">Core Skills</h2>
+          <p class="section-index" data-i18n="skillsIndex">03 &mdash; Capabilities</p>
+          <h2 class="section-title" data-i18n="skillsTitle">Core Skills</h2>
         </div>
 
-        <div class="capabilities-grid reveal">
-          <article class="capability-item">
-            <span class="capability-num">01</span>
-            <h3 class="capability-title">Inventory &amp; Logistics</h3>
-            <ul class="capability-list">
-              <li>
-                <strong>Inventory Management &amp; Stocktaking</strong>
-                <span>Reconciling physical stock balances accurately with accounting records.</span>
-              </li>
-              <li>
-                <strong>Logistics Operations</strong>
-                <span>Coordinating receiving, storage, issuing, and product safety &amp; quality.</span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="capability-item">
-            <span class="capability-num">02</span>
-            <h3 class="capability-title">Compliance, ERP &amp; Reporting</h3>
-            <ul class="capability-list">
-              <li>
-                <strong>HSE Compliance</strong>
-                <span>Maintaining Health, Safety, and Environment standards across operations.</span>
-              </li>
-              <li>
-                <strong>Data Management</strong>
-                <span>Proficient in ERP systems for invoices, pricing, and stock tracking.</span>
-              </li>
-              <li>
-                <strong>Reporting</strong>
-                <span>Advanced use of Excel and Google Sheets for expiration and custody logs.</span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="capability-item">
-            <span class="capability-num">03</span>
-            <h3 class="capability-title">Commercial &amp; Coordination</h3>
-            <ul class="capability-list">
-              <li>
-                <strong>Sales &amp; Negotiation</strong>
-                <span>Building strong client relationships, retention, and monthly target delivery.</span>
-              </li>
-              <li>
-                <strong>Communication</strong>
-                <span>Effective cross-team coordination and high task execution speed.</span>
-              </li>
-            </ul>
-          </article>
-        </div>
+        <div class="capabilities-grid reveal" id="skills-grid"></div>
 
         <div class="stack-strip reveal" aria-label="Tools and standards">
-          <span class="stack-label">Tools &amp; Standards</span>
-          <div class="stack-list">
-            <span>ERP Systems</span>
-            <span>Microsoft Excel</span>
-            <span>Google Sheets</span>
-            <span>Custody Logs</span>
-            <span>PO Verification</span>
-            <span>HSE Compliance</span>
-            <span>Returns Evaluation</span>
-            <span>Expiration Tracking</span>
-          </div>
+          <span class="stack-label" data-i18n="toolsLabel">Tools &amp; Standards</span>
+          <div class="stack-list" id="tools-list"></div>
         </div>
       </div>
     </section>
@@ -303,19 +223,21 @@
     <section class="section section-alt" id="profile">
       <div class="container about-grid">
         <div class="about-copy reveal">
-          <p class="section-index">04 &mdash; Profile &amp; Education</p>
-          <h2 class="section-title">Precision on the warehouse floor and in the ledger.</h2>
-          <p class="about-lead">
+          <p class="section-index" data-i18n="profileIndex">04 &mdash; Profile &amp; Education</p>
+          <h2 class="section-title" data-i18n="profileTitle">
+            Precision on the warehouse floor and in the ledger.
+          </h2>
+          <p class="about-lead" data-i18n="profileLead">
             Reliable stock control is built on daily discipline: verifying every shipment
             against purchase orders, protecting materials under strict HSE standards, and
             maintaining exact alignment between physical inventory and ERP records.
           </p>
 
           <div class="education-block">
-            <p class="education-eyebrow">Education</p>
-            <h3 class="education-degree">Diploma in Health Sciences</h3>
-            <p class="education-school">Health Technical Institute, Ismailia &middot; 2021</p>
-            <p class="education-note">
+            <p class="education-eyebrow" data-i18n="eduLabel">Education</p>
+            <h3 class="education-degree" data-i18n="eduDegree">Diploma in Health Sciences</h3>
+            <p class="education-school" data-i18n="eduSchool">Health Technical Institute, Ismailia &middot; 2021</p>
+            <p class="education-note" data-i18n="eduNote">
               Completed two further years of specialization &mdash; bachelor&rsquo;s certificate pending.
             </p>
           </div>
@@ -323,47 +245,47 @@
 
         <aside class="about-ledger reveal reveal-delay" aria-label="Personal details">
           <div class="ledger-row">
-            <span class="ledger-key">Location</span>
-            <span class="ledger-val">Al Khobar, Eastern Province</span>
+            <span class="ledger-key" data-i18n="ledLocKey">Location</span>
+            <span class="ledger-val" data-i18n="ledLocVal">Al Khobar, Eastern Province</span>
           </div>
           <div class="ledger-row">
-            <span class="ledger-key">Iqama</span>
-            <span class="ledger-val">Transferable, valid until July 2027</span>
+            <span class="ledger-key" data-i18n="ledIqamaKey">Iqama</span>
+            <span class="ledger-val" data-i18n="ledIqamaVal">Transferable, valid until July 2027</span>
           </div>
           <div class="ledger-row">
-            <span class="ledger-key">Nationality</span>
-            <span class="ledger-val">Egyptian</span>
+            <span class="ledger-key" data-i18n="ledNatKey">Nationality</span>
+            <span class="ledger-val" data-i18n="ledNatVal">Egyptian</span>
           </div>
           <div class="ledger-row">
-            <span class="ledger-key">Driving Licence</span>
-            <span class="ledger-val">Valid private licence</span>
+            <span class="ledger-key" data-i18n="ledDriveKey">Driving Licence</span>
+            <span class="ledger-val" data-i18n="ledDriveVal">Valid private licence</span>
           </div>
           <div class="ledger-row">
-            <span class="ledger-key">Languages</span>
-            <span class="ledger-val">Arabic &amp; English</span>
+            <span class="ledger-key" data-i18n="ledLangKey">Languages</span>
+            <span class="ledger-val" data-i18n="ledLangVal">Arabic &amp; English</span>
           </div>
           <div class="ledger-row ledger-row-action">
-            <span class="ledger-key">Phone</span>
+            <span class="ledger-key" data-i18n="ledPhoneKey">Phone</span>
             <button
               type="button"
               class="copy-inline-btn"
               data-copy-text="0505960495"
               data-copy-label="phone number"
             >
-              <span>0505960495</span>
-              <span class="copy-hint">Copy</span>
+              <span dir="ltr">0505960495</span>
+              <span class="copy-hint" data-i18n="copyBtn">Copy</span>
             </button>
           </div>
           <div class="ledger-row ledger-row-action">
-            <span class="ledger-key">Email</span>
+            <span class="ledger-key" data-i18n="ledEmailKey">Email</span>
             <button
               type="button"
               class="copy-inline-btn"
               data-copy-text="heshamsoliman1811@gmail.com"
               data-copy-label="email"
             >
-              <span>heshamsoliman1811@gmail.com</span>
-              <span class="copy-hint">Copy</span>
+              <span dir="ltr">heshamsoliman1811@gmail.com</span>
+              <span class="copy-hint" data-i18n="copyBtn">Copy</span>
             </button>
           </div>
         </aside>
@@ -374,18 +296,20 @@
     <section class="section" id="contact">
       <div class="container contact-grid">
         <div class="contact-info reveal">
-          <p class="section-index">05 &mdash; Contact</p>
-          <h2 class="contact-title">Let&rsquo;s discuss your next role or project.</h2>
-          <p class="contact-subtitle">
+          <p class="section-index" data-i18n="contactIndex">05 &mdash; Contact</p>
+          <h2 class="contact-title" data-i18n="contactTitle">
+            Let&rsquo;s discuss your next role or project.
+          </h2>
+          <p class="contact-subtitle" data-i18n="contactSubtitle">
             Available in Al Khobar and across the Eastern Province with a transferable
             iqama valid until July 2027. Reach out directly by phone, WhatsApp, or email.
           </p>
 
           <div class="contact-direct-grid">
             <div class="contact-direct">
-              <span class="contact-label">Phone &amp; WhatsApp</span>
+              <span class="contact-label" data-i18n="contactPhoneLabel">Phone &amp; WhatsApp</span>
               <div class="email-row">
-                <a href="tel:+966505960495" class="email-link" id="contact-phone-link">
+                <a href="tel:+966505960495" class="email-link" id="contact-phone-link" dir="ltr">
                   0505960495
                 </a>
                 <button
@@ -393,6 +317,7 @@
                   class="btn-text-copy"
                   data-copy-text="0505960495"
                   data-copy-label="phone number"
+                  data-i18n="copyBtn"
                 >
                   Copy
                 </button>
@@ -400,9 +325,9 @@
             </div>
 
             <div class="contact-direct">
-              <span class="contact-label">Email</span>
+              <span class="contact-label" data-i18n="contactEmailLabel">Email</span>
               <div class="email-row">
-                <a href="mailto:heshamsoliman1811@gmail.com" class="email-link" id="contact-email-link">
+                <a href="mailto:heshamsoliman1811@gmail.com" class="email-link" id="contact-email-link" dir="ltr">
                   heshamsoliman1811@gmail.com
                 </a>
                 <button
@@ -410,6 +335,7 @@
                   class="btn-text-copy"
                   data-copy-text="heshamsoliman1811@gmail.com"
                   data-copy-label="email"
+                  data-i18n="copyBtn"
                 >
                   Copy
                 </button>
@@ -418,12 +344,13 @@
           </div>
 
           <div class="social-links" aria-label="Direct actions">
-            <a href="https://wa.me/966505960495" target="_blank" rel="noreferrer" class="social-link">WhatsApp &rarr;</a>
-            <a href="tel:+966505960495" class="social-link">Call Direct &rarr;</a>
+            <a href="https://wa.me/966505960495" target="_blank" rel="noreferrer" class="social-link" data-i18n="actionWhatsapp">WhatsApp &rarr;</a>
+            <a href="tel:+966505960495" class="social-link" data-i18n="actionCall">Call Direct &rarr;</a>
             <a
               href="./assets/Hesham-Soliman-Ebrahim-CV.pdf"
               download="CV-Hesham-Soliman-Ebrahim.pdf"
               class="social-link"
+              data-i18n="actionCv"
             >
               Download CV &darr;
             </a>
@@ -432,7 +359,7 @@
 
         <form class="contact-form reveal reveal-delay" id="contact-form" novalidate>
           <div class="form-field">
-            <label for="sender-name" class="form-label">Name</label>
+            <label for="sender-name" class="form-label" data-i18n="formNameLbl">Name</label>
             <input
               type="text"
               id="sender-name"
@@ -444,29 +371,25 @@
           </div>
 
           <div class="form-field">
-            <label for="sender-email" class="form-label">Company or Email</label>
+            <label for="sender-email" class="form-label" data-i18n="formEmailLbl">Company or Email</label>
             <input
               type="email"
               id="sender-email"
               name="email"
               class="form-input"
               placeholder="hr@company.com"
+              dir="ltr"
               required
             />
           </div>
 
           <div class="form-field">
-            <label for="inquiry-type" class="form-label">Subject</label>
-            <select id="inquiry-type" name="type" class="form-input form-select">
-              <option value="Warehouse Foreman Role">Warehouse Foreman Opportunity</option>
-              <option value="Storekeeper / Inventory Control">Storekeeper / Inventory Control</option>
-              <option value="Logistics & Data Entry">Logistics &amp; ERP Data Role</option>
-              <option value="General Inquiry">General Inquiry</option>
-            </select>
+            <label for="inquiry-type" class="form-label" data-i18n="formTypeLbl">Subject</label>
+            <select id="inquiry-type" name="type" class="form-input form-select"></select>
           </div>
 
           <div class="form-field">
-            <label for="sender-message" class="form-label">Message</label>
+            <label for="sender-message" class="form-label" data-i18n="formMsgLbl">Message</label>
             <textarea
               id="sender-message"
               name="message"
@@ -479,8 +402,8 @@
 
           <div class="form-footer">
             <button type="submit" class="btn btn-primary" id="submit-inquiry-btn">
-              Compose Email
-              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              <span data-i18n="formSubmit">Compose Email</span>
+              <span class="btn-arrow dir-arrow" aria-hidden="true">&rarr;</span>
             </button>
             <p class="form-note" id="form-status" role="status" aria-live="polite"></p>
           </div>
@@ -493,9 +416,11 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <span class="brand-mark">HS</span>
-        <span class="footer-copy">&copy; <span id="current-year">2026</span> Hesham Soliman Ebrahim &middot; Al Khobar, KSA.</span>
+        <span class="footer-copy" id="footer-copy">
+          &copy; 2026 Hesham Soliman Ebrahim &middot; Al Khobar, KSA.
+        </span>
       </div>
-      <a href="#top" class="back-top" id="back-to-top">Back to top &uarr;</a>
+      <a href="#top" class="back-top" id="back-to-top" data-i18n="backToTop">Back to top &uarr;</a>
     </div>
   </footer>
 
@@ -516,6 +441,7 @@
           class="modal-close"
           id="modal-close-btn"
           aria-label="Close detail view"
+          data-i18n="modalClose"
         >
           Close &times;
         </button>
